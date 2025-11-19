@@ -1,0 +1,34 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.0.31903.59
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "QuickForge.Core", "QuickForge.Core\QuickForge.Core.csproj", "{0FA0FD05-3287-493E-B3EC-38B9B0FC8BC0}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "QuickForge.Cli", "QuickForge.Cli\QuickForge.Cli.csproj", "{79A53245-21AC-457C-A36C-CE0601BDED19}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "QuickForge.Tests", "QuickForge.Tests\QuickForge.Tests.csproj", "{EE70F5CA-17EA-408F-A1CC-93456C147E12}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{0FA0FD05-3287-493E-B3EC-38B9B0FC8BC0}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{0FA0FD05-3287-493E-B3EC-38B9B0FC8BC0}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{0FA0FD05-3287-493E-B3EC-38B9B0FC8BC0}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{0FA0FD05-3287-493E-B3EC-38B9B0FC8BC0}.Release|Any CPU.Build.0 = Release|Any CPU
+		{79A53245-21AC-457C-A36C-CE0601BDED19}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{79A53245-21AC-457C-A36C-CE0601BDED19}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{79A53245-21AC-457C-A36C-CE0601BDED19}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{79A53245-21AC-457C-A36C-CE0601BDED19}.Release|Any CPU.Build.0 = Release|Any CPU
+		{EE70F5CA-17EA-408F-A1CC-93456C147E12}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{EE70F5CA-17EA-408F-A1CC-93456C147E12}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{EE70F5CA-17EA-408F-A1CC-93456C147E12}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{EE70F5CA-17EA-408F-A1CC-93456C147E12}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+EndGlobal

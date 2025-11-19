@@ -1,0 +1,127 @@
+Windows Registry Editor Version 5.00
+
+; =====================================================================
+; QuickForge Actions - Context Menu Integration
+; =====================================================================
+Windows Registry Editor Version 5.00
+
+; =====================================================================
+; QuickForge Actions - Context Menu Integration
+; =====================================================================
+
+; ---------------------------------------------------------------------
+; File Associations (Type-Based)
+; ---------------------------------------------------------------------
+
+; Images (.jpg, .jpeg, .png, .webp)
+[HKEY_LOCAL_MACHINE\SOFTWARE\Classes\SystemFileAssociations\.jpg\shell\QuickForge]
+"MUIVerb"="QuickForge Actions"
+"Icon"="\"d:\\QuickForge\\QuickForge.Cli\\bin\\Release\\net8.0\\win-x64\\publish\\QuickForge.Cli.exe\""
+"SubCommands"="QuickForge.Merge;QuickForge.Convert;QuickForge.Tools"
+
+[HKEY_LOCAL_MACHINE\SOFTWARE\Classes\SystemFileAssociations\.jpeg\shell\QuickForge]
+"MUIVerb"="QuickForge Actions"
+"Icon"="\"d:\\QuickForge\\QuickForge.Cli\\bin\\Release\\net8.0\\win-x64\\publish\\QuickForge.Cli.exe\""
+"SubCommands"="QuickForge.Merge;QuickForge.Convert;QuickForge.Tools"
+
+[HKEY_LOCAL_MACHINE\SOFTWARE\Classes\SystemFileAssociations\.png\shell\QuickForge]
+"MUIVerb"="QuickForge Actions"
+"Icon"="\"d:\\QuickForge\\QuickForge.Cli\\bin\\Release\\net8.0\\win-x64\\publish\\QuickForge.Cli.exe\""
+"SubCommands"="QuickForge.Merge;QuickForge.Convert;QuickForge.Tools"
+
+[HKEY_LOCAL_MACHINE\SOFTWARE\Classes\SystemFileAssociations\.webp\shell\QuickForge]
+"MUIVerb"="QuickForge Actions"
+"Icon"="\"d:\\QuickForge\\QuickForge.Cli\\bin\\Release\\net8.0\\win-x64\\publish\\QuickForge.Cli.exe\""
+"SubCommands"="QuickForge.Merge;QuickForge.Convert;QuickForge.Tools"
+
+; PDF (.pdf)
+[HKEY_LOCAL_MACHINE\SOFTWARE\Classes\SystemFileAssociations\.pdf\shell\QuickForge]
+"MUIVerb"="QuickForge Actions"
+"Icon"="\"d:\\QuickForge\\QuickForge.Cli\\bin\\Release\\net8.0\\win-x64\\publish\\QuickForge.Cli.exe\""
+"SubCommands"="QuickForge.Merge;QuickForge.PdfTools"
+
+; Directory (Folders) - Keep for Bulk Rename / Merge Folder
+[HKEY_CLASSES_ROOT\Directory\shell\QuickForge]
+"MUIVerb"="QuickForge Actions"
+"Icon"="\"d:\\QuickForge\\QuickForge.Cli\\bin\\Release\\net8.0\\win-x64\\publish\\QuickForge.Cli.exe\""
+"SubCommands"="QuickForge.Merge;QuickForge.Tools"
+
+; --- Submenu 1: Convert ---
+[HKEY_LOCAL_MACHINE\SOFTWARE\Microsoft\Windows\CurrentVersion\Explorer\CommandStore\shell\QuickForge.Convert]
+"MUIVerb"="Convert"
+"SubCommands"="QuickForge.ToJPG;QuickForge.ToPNG;QuickForge.ToWEBP;QuickForge.ToPDF"
+
+; Items
+[HKEY_LOCAL_MACHINE\SOFTWARE\Microsoft\Windows\CurrentVersion\Explorer\CommandStore\shell\QuickForge.ToJPG]
+"MUIVerb"="JPG"
+[HKEY_LOCAL_MACHINE\SOFTWARE\Microsoft\Windows\CurrentVersion\Explorer\CommandStore\shell\QuickForge.ToJPG\command]
+@="\"d:\\QuickForge\\QuickForge.Cli\\bin\\Release\\net8.0\\win-x64\\publish\\QuickForge.Cli.exe\" --action convert --format jpg --source \"%1\""
+
+[HKEY_LOCAL_MACHINE\SOFTWARE\Microsoft\Windows\CurrentVersion\Explorer\CommandStore\shell\QuickForge.ToPNG]
+"MUIVerb"="PNG"
+[HKEY_LOCAL_MACHINE\SOFTWARE\Microsoft\Windows\CurrentVersion\Explorer\CommandStore\shell\QuickForge.ToPNG\command]
+@="\"d:\\QuickForge\\QuickForge.Cli\\bin\\Release\\net8.0\\win-x64\\publish\\QuickForge.Cli.exe\" --action convert --format png --source \"%1\""
+
+[HKEY_LOCAL_MACHINE\SOFTWARE\Microsoft\Windows\CurrentVersion\Explorer\CommandStore\shell\QuickForge.ToWEBP]
+"MUIVerb"="WEBP"
+[HKEY_LOCAL_MACHINE\SOFTWARE\Microsoft\Windows\CurrentVersion\Explorer\CommandStore\shell\QuickForge.ToWEBP\command]
+@="\"d:\\QuickForge\\QuickForge.Cli\\bin\\Release\\net8.0\\win-x64\\publish\\QuickForge.Cli.exe\" --action convert --format webp --source \"%1\""
+
+[HKEY_LOCAL_MACHINE\SOFTWARE\Microsoft\Windows\CurrentVersion\Explorer\CommandStore\shell\QuickForge.ToPDF]
+"MUIVerb"="PDF"
+[HKEY_LOCAL_MACHINE\SOFTWARE\Microsoft\Windows\CurrentVersion\Explorer\CommandStore\shell\QuickForge.ToPDF\command]
+@="\"d:\\QuickForge\\QuickForge.Cli\\bin\\Release\\net8.0\\win-x64\\publish\\QuickForge.Cli.exe\" --action convert --format pdf --source \"%1\""
+
+; --- Submenu 2: Image Tools ---
+[HKEY_LOCAL_MACHINE\SOFTWARE\Microsoft\Windows\CurrentVersion\Explorer\CommandStore\shell\QuickForge.Tools]
+"MUIVerb"="Image Tools"
+"SubCommands"="QuickForge.ResizeSmall;QuickForge.ResizeMedium;QuickForge.ResizeLarge;QuickForge.Compress;QuickForge.Rename"
+
+; Resize Items
+[HKEY_LOCAL_MACHINE\SOFTWARE\Microsoft\Windows\CurrentVersion\Explorer\CommandStore\shell\QuickForge.ResizeSmall]
+"MUIVerb"="Resize (25%)"
+[HKEY_LOCAL_MACHINE\SOFTWARE\Microsoft\Windows\CurrentVersion\Explorer\CommandStore\shell\QuickForge.ResizeSmall\command]
+@="\"d:\\QuickForge\\QuickForge.Cli\\bin\\Release\\net8.0\\win-x64\\publish\\QuickForge.Cli.exe\" --action resize --resize 25 --source \"%1\""
+
+[HKEY_LOCAL_MACHINE\SOFTWARE\Microsoft\Windows\CurrentVersion\Explorer\CommandStore\shell\QuickForge.ResizeMedium]
+"MUIVerb"="Resize (50%)"
+[HKEY_LOCAL_MACHINE\SOFTWARE\Microsoft\Windows\CurrentVersion\Explorer\CommandStore\shell\QuickForge.ResizeMedium\command]
+@="\"d:\\QuickForge\\QuickForge.Cli\\bin\\Release\\net8.0\\win-x64\\publish\\QuickForge.Cli.exe\" --action resize --resize 50 --source \"%1\""
+
+[HKEY_LOCAL_MACHINE\SOFTWARE\Microsoft\Windows\CurrentVersion\Explorer\CommandStore\shell\QuickForge.ResizeLarge]
+"MUIVerb"="Resize (75%)"
+[HKEY_LOCAL_MACHINE\SOFTWARE\Microsoft\Windows\CurrentVersion\Explorer\CommandStore\shell\QuickForge.ResizeLarge\command]
+@="\"d:\\QuickForge\\QuickForge.Cli\\bin\\Release\\net8.0\\win-x64\\publish\\QuickForge.Cli.exe\" --action resize --resize 75 --source \"%1\""
+
+; Compress
+[HKEY_LOCAL_MACHINE\SOFTWARE\Microsoft\Windows\CurrentVersion\Explorer\CommandStore\shell\QuickForge.Compress]
+"MUIVerb"="Compress (Medium)"
+[HKEY_LOCAL_MACHINE\SOFTWARE\Microsoft\Windows\CurrentVersion\Explorer\CommandStore\shell\QuickForge.Compress\command]
+@="\"d:\\QuickForge\\QuickForge.Cli\\bin\\Release\\net8.0\\win-x64\\publish\\QuickForge.Cli.exe\" --action compress --quality medium --source \"%1\""
+
+; Rename
+[HKEY_LOCAL_MACHINE\SOFTWARE\Microsoft\Windows\CurrentVersion\Explorer\CommandStore\shell\QuickForge.Rename]
+"MUIVerb"="Bulk Rename (Sequence)"
+[HKEY_LOCAL_MACHINE\SOFTWARE\Microsoft\Windows\CurrentVersion\Explorer\CommandStore\shell\QuickForge.Rename\command]
+@="\"d:\\QuickForge\\QuickForge.Cli\\bin\\Release\\net8.0\\win-x64\\publish\\QuickForge.Cli.exe\" --action rename --bulk-pattern A --base \"renamed\" --source \"%1\""
+
+; --- Submenu 3: PDF Tools ---
+[HKEY_LOCAL_MACHINE\SOFTWARE\Microsoft\Windows\CurrentVersion\Explorer\CommandStore\shell\QuickForge.PdfTools]
+"MUIVerb"="PDF Tools"
+"SubCommands"="QuickForge.PdfToImage;QuickForge.CompressPdf"
+
+[HKEY_LOCAL_MACHINE\SOFTWARE\Microsoft\Windows\CurrentVersion\Explorer\CommandStore\shell\QuickForge.PdfToImage]
+"MUIVerb"="PDF to Image"
+[HKEY_LOCAL_MACHINE\SOFTWARE\Microsoft\Windows\CurrentVersion\Explorer\CommandStore\shell\QuickForge.PdfToImage\command]
+@="\"d:\\QuickForge\\QuickForge.Cli\\bin\\Release\\net8.0\\win-x64\\publish\\QuickForge.Cli.exe\" --action pdf-to-image --source \"%1\""
+
+[HKEY_LOCAL_MACHINE\SOFTWARE\Microsoft\Windows\CurrentVersion\Explorer\CommandStore\shell\QuickForge.CompressPdf]
+"MUIVerb"="Compress PDF"
+[HKEY_LOCAL_MACHINE\SOFTWARE\Microsoft\Windows\CurrentVersion\Explorer\CommandStore\shell\QuickForge.CompressPdf\command]
+@="\"d:\\QuickForge\\QuickForge.Cli\\bin\\Release\\net8.0\\win-x64\\publish\\QuickForge.Cli.exe\" --action compress-pdf --source \"%1\""
+
+; --- Top Level Items (Merge) ---
+[HKEY_LOCAL_MACHINE\SOFTWARE\Microsoft\Windows\CurrentVersion\Explorer\CommandStore\shell\QuickForge.Merge]
+"MUIVerb"="Merge to PDF"
+[HKEY_LOCAL_MACHINE\SOFTWARE\Microsoft\Windows\CurrentVersion\Explorer\CommandStore\shell\QuickForge.Merge\command]
+@="\"d:\\QuickForge\\QuickForge.Cli\\bin\\Release\\net8.0\\win-x64\\publish\\QuickForge.Cli.exe\" --action merge --source \"%1\""

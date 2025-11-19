@@ -1,0 +1,12 @@
+D:\QuickForge\QuickForge.Core\bin\Release\net8.0-windows10.0.19041.0\QuickForge.Core.deps.json
+D:\QuickForge\QuickForge.Core\bin\Release\net8.0-windows10.0.19041.0\QuickForge.Core.dll
+D:\QuickForge\QuickForge.Core\bin\Release\net8.0-windows10.0.19041.0\QuickForge.Core.pdb
+D:\QuickForge\QuickForge.Core\obj\Release\net8.0-windows10.0.19041.0\QuickForge.Core.csproj.AssemblyReference.cache
+D:\QuickForge\QuickForge.Core\obj\Release\net8.0-windows10.0.19041.0\QuickForge.Core.GeneratedMSBuildEditorConfig.editorconfig
+D:\QuickForge\QuickForge.Core\obj\Release\net8.0-windows10.0.19041.0\QuickForge.Core.AssemblyInfoInputs.cache
+D:\QuickForge\QuickForge.Core\obj\Release\net8.0-windows10.0.19041.0\QuickForge.Core.AssemblyInfo.cs
+D:\QuickForge\QuickForge.Core\obj\Release\net8.0-windows10.0.19041.0\QuickForge.Core.csproj.CoreCompileInputs.cache
+D:\QuickForge\QuickForge.Core\obj\Release\net8.0-windows10.0.19041.0\QuickForge.Core.dll
+D:\QuickForge\QuickForge.Core\obj\Release\net8.0-windows10.0.19041.0\refint\QuickForge.Core.dll
+D:\QuickForge\QuickForge.Core\obj\Release\net8.0-windows10.0.19041.0\QuickForge.Core.pdb
+D:\QuickForge\QuickForge.Core\obj\Release\net8.0-windows10.0.19041.0\ref\QuickForge.Core.dll
