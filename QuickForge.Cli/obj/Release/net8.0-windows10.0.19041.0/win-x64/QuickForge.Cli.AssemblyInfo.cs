@@ -13,7 +13,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("QuickForge.Cli")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Release")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+90303f26480f266d33f85bf7b8c22f17ca2fbe7a")]
 [assembly: System.Reflection.AssemblyProductAttribute("QuickForge.Cli")]
 [assembly: System.Reflection.AssemblyTitleAttribute("QuickForge.Cli")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]

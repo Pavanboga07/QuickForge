@@ -37,3 +37,4 @@ D:\QuickForge\QuickForge.Cli\obj\Release\net8.0-windows10.0.19041.0\win-x64\refi
 D:\QuickForge\QuickForge.Cli\obj\Release\net8.0-windows10.0.19041.0\win-x64\QuickForge.Cli.pdb
 D:\QuickForge\QuickForge.Cli\obj\Release\net8.0-windows10.0.19041.0\win-x64\QuickForge.Cli.genruntimeconfig.cache
 D:\QuickForge\QuickForge.Cli\obj\Release\net8.0-windows10.0.19041.0\win-x64\ref\QuickForge.Cli.dll
+D:\QuickForge\QuickForge.Cli\obj\Release\net8.0-windows10.0.19041.0\win-x64\QuickForge.Cli.sourcelink.json
